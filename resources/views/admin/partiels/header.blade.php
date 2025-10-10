@@ -23,6 +23,7 @@
     <img class="animation__shake" src="{{asset('assets/dist/img/AdminLTELogo.png')}}" alt="AdminLTELogo" height="60" width="60">
   </div>
 
+
   <!-- Navbar -->
   <nav class="main-header navbar navbar-expand navbar-white navbar-light">
     <ul class="navbar-nav">
@@ -104,6 +105,7 @@
       </li>
     </ul>
   </nav>
+
   <!-- /.navbar -->
 
   <!-- Main Sidebar Container -->
@@ -271,9 +273,22 @@
               <p class="text">Important</p>
             </a>
           </li>
+          <li class="nav-item">
+            <a href="{{route('admin.logout')}}" class="nav-link">
+              <i class="nav-icon far fa-circle text-danger"></i>
+              <p class="text">Logout Admin</p>
+            </a>
+          </li>
         </ul>
       </nav>
       <!-- /.sidebar-menu -->
     </div>
     <!-- /.sidebar -->
   </aside>
+    @if(session('error'))
+        <x-message type="danger" :message="session('error')" />
+    @endif
+
+    @if(session('success'))
+        <x-message type="success" :message="session('success')" />
+    @endif

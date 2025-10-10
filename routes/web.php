@@ -12,7 +12,7 @@ Route::controller(AdminLoginController::class)->prefix('admin')->name('admin.')-
     Route::get('login', 'showLoginForm')->name('login');
     Route::post('login', 'login')->name('login.submit');
     Route::middleware('AdminCheck')->group(function () {
-        Route::post('logout', 'logout')->name('logout');
+        Route::any('logout', 'logout')->name('logout');
      
         Route::get('change-password', 'changepassword')->name('change-password');
         Route::post('update-password', 'updatepassword')->name('update-password');

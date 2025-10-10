@@ -18,6 +18,6 @@ class AdminCheck
         if (auth()->check() && auth()->user()->is_admin) {
             return $next($request);
         }
-        abort(403, 'Unauthorized action.');
+        return redirect()->route('admin.login')->with('error','Please Login First!');
     }
 }
