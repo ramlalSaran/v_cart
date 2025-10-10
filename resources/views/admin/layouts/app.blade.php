@@ -1,8 +1,8 @@
-@include('admin.includes.header')
+@include('admin.partiels.header')
 
 
 @yield('content')
-@include('admin.includes.footer')
+@include('admin.partiels.footer')
 
 
  

@@ -23,6 +23,7 @@ class User extends Authenticatable
         'email',
         'phone',
         'profile_image',
+        'is_admin',
         'password',
     ];
 
