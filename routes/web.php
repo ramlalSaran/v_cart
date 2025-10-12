@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Admin\PageController;
+use App\Http\Controllers\Admin\CouponController;
 use App\Http\Controllers\Admin\SliderController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Auth\AdminLoginController;
@@ -30,4 +31,7 @@ Route::prefix('admin')->name('admin.')->middleware('AdminCheck')->group(function
 });
 Route::prefix('admin')->name('admin.')->middleware('AdminCheck')->group(function () {
     Route::resource('sliders', SliderController::class);
+});
+Route::prefix('admin')->name('admin.')->middleware('AdminCheck')->group(function () {
+    Route::resource('coupons', CouponController::class);
 });

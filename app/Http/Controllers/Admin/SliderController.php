@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Admin;
 use App\Models\Slider;
 use Illuminate\Http\Request;
 use App\Http\Controllers\Controller;
+use Illuminate\Support\Facades\Storage;
 
 class SliderController extends Controller
 {
@@ -55,6 +56,14 @@ class SliderController extends Controller
         }
         $slider->save();
         return redirect()->route('admin.sliders.index')->with('success', 'Slider updated successfully.');
+    }
+
+    public function delete(Slider $slider){
+        if ($slider->slider_image) {
+            Storage::disk('public')->delete($slider->slider_image);
+        }
+        $slider->delete();
+        return redirect()->route('admin.sliders.index')->with('success', 'Slider deleted successfully.');
     }
 
 }
