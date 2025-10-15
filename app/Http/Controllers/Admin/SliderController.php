@@ -10,16 +10,19 @@ use Illuminate\Support\Facades\Storage;
 class SliderController extends Controller
 {
     public function index(){
-        $sliders = Slider::latest()->paginat(10);
-        return view('admin.sliders.index',['sliders',$sliders]);
+        $sliders = Slider::latest()->paginate(10);
+        return view('admin.sliders.index',['sliders'=> $sliders]);
     }
+
     public function create(){
         return view('admin.sliders.create');
     }
+
     public function edit($id){
-        $sliders = Slider::find($id);
-        return view('admin.sliders.edit');
+        $slider = Slider::find($id);
+        return view('admin.sliders.edit',['slider' => $slider]);
     }
+    
     public function store(Request $request){
         $request->validate([
             'title' => 'required|min:3|max:30',
@@ -58,7 +61,7 @@ class SliderController extends Controller
         return redirect()->route('admin.sliders.index')->with('success', 'Slider updated successfully.');
     }
 
-    public function delete(Slider $slider){
+    public function destroy(Slider $slider){
         if ($slider->slider_image) {
             Storage::disk('public')->delete($slider->slider_image);
         }
