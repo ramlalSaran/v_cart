@@ -149,8 +149,8 @@
       <!-- Sidebar Menu -->
       <nav class="mt-2">
         <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
-          <!-- Add icons to the links using the .nav-icon class
-               with font-awesome or any other icon font library -->
+
+          <!-- Dashboard -->
           <li class="nav-item menu-open">
             <a href="#" class="nav-link active">
               <i class="nav-icon fas fa-tachometer-alt"></i>
@@ -161,145 +161,204 @@
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
-                <a href="{{route('admin.dashboard')}}" class="nav-link active">
+                <a href="{{ route('admin.dashboard') }}" class="nav-link active">
                   <i class="far fa-circle nav-icon"></i>
                   <p>Dashboard</p>
                 </a>
               </li>
             </ul>
           </li>
-          <!-- <li class="nav-item">
+
+          <!-- Users -->
+          <li class="nav-item">
             <a href="#" class="nav-link">
-              <i class="nav-icon fas fa-th"></i>
-              <p>
-                Pages 
-                <span class="right badge badge-danger">New</span>
-              </p>
+              <i class="nav-icon fas fa-users"></i>
+              <p>Users</p>
             </a>
-          </li> -->
+          </li>
+
+          <!-- Admins -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-user-shield"></i>
+              <p>Admins</p>
+            </a>
+          </li>
+
+          <!-- Roles -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-user-tag"></i>
+              <p>Roles</p>
+            </a>
+          </li>
+
+          <!-- Permissions -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-lock"></i>
+              <p>Permissions</p>
+            </a>
+          </li>
+
+          <!-- Categories -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-list"></i>
+              <p>Categories</p>
+            </a>
+          </li>
+
+          <!-- Products -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-box"></i>
+              <p>Products</p>
+            </a>
+          </li>
+
+          <!-- Product Attributes -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-tags"></i>
+              <p>Product Attributes</p>
+            </a>
+          </li>
+
+          <!-- Orders -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-shopping-cart"></i>
+              <p>Orders</p>
+            </a>
+          </li>
+
+          <!-- Order Items -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-box-open"></i>
+              <p>Order Items</p>
+            </a>
+          </li>
+
+          <!-- Carts -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-shopping-basket"></i>
+              <p>Carts</p>
+            </a>
+          </li>
+
+          <!-- Wishlists -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-heart"></i>
+              <p>Wishlists</p>
+            </a>
+          </li>
+
+          <!-- Pages -->
           <li class="nav-item">
             <a href="#" class="nav-link">
               <i class="nav-icon fas fa-copy"></i>
               <p>
                 Pages
                 <i class="fas fa-angle-left right"></i>
-                <span class="badge badge-info right"></span>
               </p>
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
-                <a href="{{route('admin.pages.index')}}" class="nav-link">
+                <a href="{{ route('admin.pages.index') }}" class="nav-link">
                   <i class="far fa-circle nav-icon"></i>
                   <p>Page List</p>
                 </a>
               </li>
               <li class="nav-item">
-                <a href="{{route('admin.pages.create')}}" class="nav-link">
+                <a href="{{ route('admin.pages.create') }}" class="nav-link">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Page Create </p>
-                </a>
-              </li>
-            </ul>
-          </li>
-          <li class="nav-item">
-            <a href="#" class="nav-link">
-              <i class="nav-icon fas fa-copy"></i>
-              <p>
-                Sliders
-                <i class="fas fa-angle-left right"></i>
-                <span class="badge badge-info right"></span>
-              </p>
-            </a>
-            <ul class="nav nav-treeview">
-              <li class="nav-item">
-                <a href="{{route('admin.sliders.index')}}" class="nav-link">
-                  <i class="far fa-circle nav-icon"></i>
-                  <p>Slider List</p>
-                </a>
-              </li>
-              <li class="nav-item">
-                <a href="{{route('admin.sliders.create')}}" class="nav-link">
-                  <i class="far fa-circle nav-icon"></i>
-                  <p>Sliders Create </p>
+                  <p>Page Create</p>
                 </a>
               </li>
             </ul>
           </li>
 
+          <!-- Sliders -->
           <li class="nav-item">
             <a href="#" class="nav-link">
-              <i class="nav-icon fas fa-copy"></i>
+              <i class="nav-icon fas fa-images"></i>
               <p>
-                Coupon
+                Sliders
                 <i class="fas fa-angle-left right"></i>
-                <span class="badge badge-info right"></span>
               </p>
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
-                <a href="{{route('admin.coupons.index')}}" class="nav-link">
+                <a href="{{ route('admin.sliders.index') }}" class="nav-link">
+                  <i class="far fa-circle nav-icon"></i>
+                  <p>Slider List</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="{{ route('admin.sliders.create') }}" class="nav-link">
+                  <i class="far fa-circle nav-icon"></i>
+                  <p>Slider Create</p>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Notifications -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-bell"></i>
+              <p>Notifications</p>
+            </a>
+          </li>
+
+          <!-- Coupons -->
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon fas fa-ticket-alt"></i>
+              <p>
+                Coupons
+                <i class="fas fa-angle-left right"></i>
+              </p>
+            </a>
+            <ul class="nav nav-treeview">
+              <li class="nav-item">
+                <a href="{{ route('admin.coupons.index') }}" class="nav-link">
                   <i class="far fa-circle nav-icon"></i>
                   <p>Coupon List</p>
                 </a>
               </li>
               <li class="nav-item">
-                <a href="{{route('admin.coupons.create')}}" class="nav-link">
+                <a href="{{ route('admin.coupons.create') }}" class="nav-link">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Coupon Create </p>
+                  <p>Coupon Create</p>
                 </a>
               </li>
             </ul>
           </li>
+
+          <!-- Reviews -->
           <li class="nav-item">
             <a href="#" class="nav-link">
-              <i class="nav-icon fas fa-chart-pie"></i>
-              <p>
-                Charts
-                <i class="right fas fa-angle-left"></i>
-              </p>
-            </a>
-            <ul class="nav nav-treeview">
-              <li class="nav-item">
-                <a href="pages/charts/chartjs.html" class="nav-link">
-                  <i class="far fa-circle nav-icon"></i>
-                  <p>ChartJS</p>
-                </a>
-              </li>
-              <li class="nav-item">
-                <a href="pages/charts/flot.html" class="nav-link">
-                  <i class="far fa-circle nav-icon"></i>
-                  <p>Flot</p>
-                </a>
-              </li>
-              <li class="nav-item">
-                <a href="pages/charts/inline.html" class="nav-link">
-                  <i class="far fa-circle nav-icon"></i>
-                  <p>Inline</p>
-                </a>
-              </li>
-              <li class="nav-item">
-                <a href="pages/charts/uplot.html" class="nav-link">
-                  <i class="far fa-circle nav-icon"></i>
-                  <p>uPlot</p>
-                </a>
-              </li>
-            </ul>
-          </li>
-          <li class="nav-header">LABELS</li>
-          <li class="nav-item">
-            <a href="#" class="nav-link">
-              <i class="nav-icon far fa-circle text-danger"></i>
-              <p class="text">Important</p>
+              <i class="nav-icon fas fa-star"></i>
+              <p>Reviews</p>
             </a>
           </li>
-          <li class="nav-item">
-            <a href="{{route('admin.logout')}}" class="nav-link">
-              <i class="nav-icon far fa-circle text-danger"></i>
-              <p class="text">Logout Admin</p>
+
+          <!-- Logout -->
+          <li class="nav-item mt-3">
+            <a href="{{ route('admin.logout') }}" class="nav-link">
+              <i class="nav-icon fas fa-sign-out-alt text-danger"></i>
+              <p>Logout Admin</p>
             </a>
           </li>
+
         </ul>
       </nav>
+
       <!-- /.sidebar-menu -->
     </div>
     <!-- /.sidebar -->
